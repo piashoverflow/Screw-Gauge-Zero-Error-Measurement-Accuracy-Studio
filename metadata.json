@@ -1,0 +1,6 @@
+{
+  "name": "Screw Gauge, Zero Error & Measurement Accuracy Studio",
+  "description": "Interactive high-contrast scientific studio for micrometer screw gauge anatomy, pitch and least count, 3.5x magnifying zoom loupe measurement, mechanical zero error calibration, self-test quiz, and percentage error propagation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
